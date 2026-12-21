@@ -1,0 +1,36 @@
+{
+    "version": "0.18.0-enhanced.2",
+    "description": "Alacritty Enhanced, a maintained fork of the Alacritty terminal emulator",
+    "homepage": "https://github.com/cngeeks/alacritty-enhanced",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/cngeeks/alacritty-enhanced/releases/download/v0.18.0-enhanced.2/Alacritty-Enhanced-v0.18.0-enhanced.2-x64-portable.exe#/alacritty-enhanced.exe",
+            "hash": "03ec83dae53c65725bfb8ebd3bc12d9112b8bd8eb4dea1c3bf34978431b03fd8"
+        },
+        "arm64": {
+            "url": "https://github.com/cngeeks/alacritty-enhanced/releases/download/v0.18.0-enhanced.2/Alacritty-Enhanced-v0.18.0-enhanced.2-arm64-portable.exe#/alacritty-enhanced.exe",
+            "hash": "bbe418d8687f837dbf1595dea9c498176416fdd0dd7046a32e418c9633e96d8f"
+        }
+    },
+    "bin": "alacritty-enhanced.exe",
+    "shortcuts": [
+        [
+            "alacritty-enhanced.exe",
+            "Alacritty Enhanced"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/cngeeks/alacritty-enhanced"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/cngeeks/alacritty-enhanced/releases/download/v$version/Alacritty-Enhanced-v$version-x64-portable.exe#/alacritty-enhanced.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/cngeeks/alacritty-enhanced/releases/download/v$version/Alacritty-Enhanced-v$version-arm64-portable.exe#/alacritty-enhanced.exe"
+            }
+        }
+    }
+}
